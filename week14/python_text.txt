@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Many beginners learn Python first because Python reads like English.
+Files in Python are opened with the open() function.
+I love Python!
+Pythonic code is clean code.

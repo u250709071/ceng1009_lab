@@ -1,0 +1,8 @@
+First line of the file.
+
+The line above was empty.
+                     
+That one only had spaces.
+
+
+Last line.
